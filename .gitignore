@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.systemd
+CLAUDE.md
+entities.json
+mempalace.yaml

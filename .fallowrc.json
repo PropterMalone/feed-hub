@@ -1,0 +1,5 @@
+{
+	"entry": ["src/main.ts"],
+	"ignorePatterns": ["dist/**", "node_modules/**", "faq/**"],
+	"ignoreDependencies": ["propter-bsky-kit"]
+}

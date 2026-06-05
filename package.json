@@ -1,0 +1,30 @@
+{
+  "name": "feed-hub",
+  "version": "0.1.0",
+  "description": "Multi-tenant Bluesky feed server built on propter-bsky-kit",
+  "private": true,
+  "license": "MIT",
+  "author": "the user Propter <user@example.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PropterMalone/feed-hub.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/main.js",
+    "lint:dead": "knip && fallow dead-code",
+    "lint:dead:full": "knip && fallow",
+    "validate": "tsc -b && npm run lint:dead"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "propter-bsky-kit": "file:../propter-bsky-kit"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "fallow": "2.69.0",
+    "knip": "6.12.2",
+    "typescript": "^5.7.0"
+  }
+}
